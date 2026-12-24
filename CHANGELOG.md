@@ -4,6 +4,12 @@ All notable changes to `@fopost/sdk` are documented here.
 
 ## Unreleased
 
+## 0.9.1
+
+### Added
+
+- `'whatsapp'` on the `Platform` union.
+
 ## 0.9.0
 
 ### Added

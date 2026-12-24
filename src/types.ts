@@ -37,7 +37,8 @@ export type Platform =
   | 'wordpress'
   | 'nostr'
   | 'whop'
-  | 'skool';
+  | 'skool'
+  | 'whatsapp';
 
 export type PostStatus =
   'draft' | 'pending_approval' | 'scheduled' | 'publishing' | 'published' | 'failed' | 'cancelled';
