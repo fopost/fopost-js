@@ -10,6 +10,7 @@ export type Platform =
   | 'instagram-business'
   | 'facebook'
   | 'linkedin'
+  | 'linkedin-page'
   | 'tiktok'
   | 'youtube'
   | 'bluesky'
