@@ -4,6 +4,8 @@ All notable changes to `@fopost/sdk` are documented here.
 
 ## Unreleased
 
+## 0.9.0
+
 ### Added
 
 - `'linkedin-page'` on the `Platform` union.
