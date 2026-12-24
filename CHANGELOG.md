@@ -6,6 +6,7 @@ All notable changes to `@fopost/sdk` are documented here.
 
 ### Added
 
+- `'linkedin-page'` on the `Platform` union.
 - `designs` resource: `list`, `get`, `create`, `update`, `delete`, `listVersions`,
   `restoreVersion`, `duplicate`, `export`, `bulk`, `posts`, `textToSlides` and `fromPost` over
   `/v1/designs`. The design document travels as a plain object (`DesignDocument`); `update` and
